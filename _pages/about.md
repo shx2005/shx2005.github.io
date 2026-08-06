@@ -17,7 +17,7 @@ redirect_from:
 
 I am **Haoxiang Sun**, an undergraduate student in **Computer Science and Engineering** at **Sichuan University** (2023.09 - expected 2027.06), currently with GPA **3.79/4.0**.
 
-Since 2024.12, I have been a research intern at [**DICALab**](https://center.dicalab.cn/) (Data Intelligence and Computing Art Laboratory), supervised by [**Dr. Tao Wang**](https://twangnh.github.io/). My current work focuses on:
+Since 2024.12, I have been a research intern at [**DICALab**](https://center.dicalab.cn/) **@ Sichuan University** (Data Intelligence and Computing Art Laboratory), supervised by [**Dr. Tao Wang**](https://twangnh.github.io/). My current work focuses on:
 
 - Multimodal Large Language Models (MLLMs / VLLMs)
 - Transferring VLLMs to real-world applications
@@ -25,18 +25,14 @@ Since 2024.12, I have been a research intern at [**DICALab**](https://center.dic
 
 <span class='anchor' id='about-me'></span>
 
-<div class="cvpr-banner" markdown="1">
-**CVPR 2026:** I will attend **CVPR 2026** in **Denver, Colorado, USA**, from **June 3 to June 8, 2026**. Feel free to reach out if you would like to meet up or grab a meal in person!
-</div>
-
-_Updated on May 2026._
+_Updated on August 2026._
 
 
 # 🔥 News
-- *2026.03*: &nbsp;[From Structure to Synergy: A Survey of Vision-Language Perception Paradigm Evolution in Multimodal Large Language Models](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MOgH2ksAAAAJ&citation_for_view=MOgH2ksAAAAJ:u-x6o8ySG0sC) accepted by **Information Fusion**.
-- *2026.02*: &nbsp;[Dr. Seg: Revisiting GRPO Training for Visual Large Language Models through Perception-Oriented Design](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MOgH2ksAAAAJ&citation_for_view=MOgH2ksAAAAJ:u5HHmVD_uO8C) accepted by **CVPR 2026**.
+- *2026.03*: &nbsp;[From Structure to Synergy: A Survey of Vision-Language Perception Paradigm Evolution in Multimodal Large Language Models](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MOgH2ksAAAAJ&citation_for_view=MOgH2ksAAAAJ:u-x6o8ySG0sC) accepted by **Information Fusion** (**CAS Q1 Top Journal**).
+- *2026.02*: &nbsp;[Dr. Seg: Revisiting GRPO Training for Visual Large Language Models through Perception-Oriented Design](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MOgH2ksAAAAJ&citation_for_view=MOgH2ksAAAAJ:u5HHmVD_uO8C) accepted by **CVPR 2026** (**CCF-A**).
 <!-- - *2026.01*: &nbsp;Started contributing to vLLM and vLLM-speculators with a focus on multimodal speculative decoding. -->
-- *2024.12*: &nbsp;Joined DICALab as a research intern.
+- *2024.12*: &nbsp;Joined DICALab @ Sichuan University as a research intern.
 
 # 🧩 Open Source Contributions
 - *2026.01 - now*, Contributor @ **vLLM-speculators**
@@ -77,7 +73,8 @@ From Structure to Synergy: A Survey of Vision-Language Perception Paradigm Evolu
 -->
 
 # 💻 Internships
-- *2024.12 - now*, Research Intern, [DICALab](https://center.dicalab.cn/) (Data Intelligence and Computing Art Laboratory), Chengdu, China.  
+- *2026.07 - now*, Research Intern, **YuanGroup @ Peking University**, Shenzhen, China.
+- *2024.12 - now*, Research Intern, [DICALab](https://center.dicalab.cn/) **@ Sichuan University** (Data Intelligence and Computing Art Laboratory), Chengdu, China.<br>
   Supervised by [Dr. Tao Wang](https://twangnh.github.io/); focusing on multimodal LLMs for visual perception.
 
 <!-- # 🧩 Open Source Contributions
