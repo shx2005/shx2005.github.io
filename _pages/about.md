@@ -25,12 +25,14 @@ My current work focuses on **multimodal understanding and generation**.
 
 <span class='anchor' id='about-me'></span>
 
-_Updated on August 2026._
+_Updated on September 2026._
 
 
 # 🔥 News
+- *2026.09*: &nbsp;Joined **StepFun** as a pre-training intern.
 - *2026.08*: &nbsp;[UniWorld-Design: From Pixel Generation to Layer-Native Design](https://arxiv.org/abs/2608.03971) technical report released.
 - *2026.07*: &nbsp;[V-Zero: Answer-Label-Free On-Policy Distillation with Contrastive Evidence Gating for Fine-Grained Visual Reasoning](https://arxiv.org/abs/2606.25319) preprint released on **arXiv**.
+- *2026.05*: &nbsp;I will join [**YuanGroup**](https://github.com/PKU-YuanGroup) **@ Peking University** in Fall 2027.
 - *2026.03*: &nbsp;[From Structure to Synergy: A Survey of Vision-Language Perception Paradigm Evolution in Multimodal Large Language Models](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MOgH2ksAAAAJ&citation_for_view=MOgH2ksAAAAJ:u-x6o8ySG0sC) accepted by **Information Fusion** (**CAS Q1 Top Journal**).
 - *2026.02*: &nbsp;[Dr. Seg: Revisiting GRPO Training for Visual Large Language Models through Perception-Oriented Design](https://scholar.google.com/citations?view_op=view_citation&hl=en&user=MOgH2ksAAAAJ&citation_for_view=MOgH2ksAAAAJ:u5HHmVD_uO8C) accepted by **CVPR 2026** (**CCF-A**).
 <!-- - *2026.01*: &nbsp;Started contributing to vLLM and vLLM-speculators with a focus on multimodal speculative decoding. -->
@@ -38,6 +40,9 @@ _Updated on August 2026._
 
 # 🧩 Open Source Contributions
 - *2026.01 - now*, Contributor @ **vLLM-speculators**
+
+# 🧑‍⚖️ Academic Service
+- *2026 - 2027*, Reviewer @ **AAAI 2027**
 
 <!-- 
 # 📝 Publications 
