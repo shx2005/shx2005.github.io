@@ -19,7 +19,7 @@ I am **Haoxiang Sun**, an undergraduate student in **Computer Science and Engine
 
 Since 2024.12, I have been a research intern at [**DICALab**](https://center.dicalab.cn/) **@ Sichuan University** (Data Intelligence and Computing Art Laboratory), supervised by [**Dr. Tao Wang**](https://twangnh.github.io/).
 
-Since 2026.07, I have been a research intern at [**YuanGroup**](https://github.com/PKU-YuanGroup) **@ Peking University**, supervised by [**Dr. Li Yuan**](https://scholar.google.com/citations?user=-5juAR0AAAAJ&hl=en).
+Since 2026.07, I have been a research intern at [**YuanGroup**](https://github.com/PKU-YuanGroup) **@ Peking University**, supervised by [**Dr. Li Yuan**](https://scholar.google.com/citations?user=-5juAR0AAAAJ&hl=en). I will join Peking University as a master's student in September 2027.
 
 My current work focuses on **multimodal understanding and generation**.
 
@@ -80,6 +80,7 @@ From Structure to Synergy: A Survey of Vision-Language Perception Paradigm Evolu
 -->
 
 # 💻 Internships
+- *2026.09 - now*, Pre-training Intern, **StepFun**.
 - *2026.07 - now*, Research Intern, [**YuanGroup**](https://github.com/PKU-YuanGroup) **@ Peking University**, Shenzhen, China.
 - *2024.12 - now*, Research Intern, [**DICALab**](https://center.dicalab.cn/) **@ Sichuan University** (Data Intelligence and Computing Art Laboratory), Chengdu, China.
 
