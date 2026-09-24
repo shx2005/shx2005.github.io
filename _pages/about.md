@@ -15,17 +15,20 @@ redirect_from:
 {% endif %}
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
-I am **Haoxiang Sun**, an undergraduate student in **Computer Science and Engineering** at **Sichuan University** (2023.09 - expected 2027.06), currently with GPA **3.79/4.0**.
 
-Since 2024.12, I have been a research intern at [**DICALab**](https://center.dicalab.cn/) **@ Sichuan University** (Data Intelligence and Computing Art Laboratory), supervised by [**Dr. Tao Wang**](https://twangnh.github.io/).
+I am **Haoxiang Sun**, an undergraduate student in **Computer Science and Engineering** at **Sichuan University** (September 2023 – expected June 2027), with a GPA of **3.8/4.0**.
 
-Since 2026.07, I have been a research intern at [**YuanGroup**](https://github.com/PKU-YuanGroup) **@ Peking University**, supervised by [**Dr. Li Yuan**](https://scholar.google.com/citations?user=-5juAR0AAAAJ&hl=en). I will join Peking University as a master's student in September 2027.
+Since December 2024, I have been a research intern at [**DICALab**](https://center.dicalab.cn/) at **Sichuan University** (Data Intelligence and Computing Art Laboratory), supervised by [**Dr. Tao Wang**](https://twangnh.github.io/).
 
-My current work focuses on **multimodal understanding and generation**.
+Since July 2026, I have been a research intern at [**YuanGroup**](https://github.com/PKU-YuanGroup) at **Peking University**, supervised by [**Dr. Li Yuan**](https://scholar.google.com/citations?user=-5juAR0AAAAJ&hl=en).
+
+Since September 2026, I have been a pre-training intern at **StepFun**.
+
+My current research focuses on **multimodal understanding and generation**.
 
 <span class='anchor' id='about-me'></span>
 
-_Updated on September 2026._
+*Updated in September 2026.*
 
 
 # 🔥 News
@@ -42,7 +45,7 @@ _Updated on September 2026._
 - *2026.01 - now*, Contributor @ **vLLM-speculators**
 
 # 🧑‍⚖️ Academic Service
-- *2026 - 2027*, Reviewer @ **AAAI 2027**
+- *2026 - 2027*, Reviewer @ **AAAI 2027** **ICLR 2027**
 
 <!-- 
 # 📝 Publications 
@@ -70,11 +73,13 @@ From Structure to Synergy: A Survey of Vision-Language Perception Paradigm Evolu
   - Built the challenging `COCONut` dataset for multi-object perception.
 
 # 🎖 Honors and Awards
+- *2026.09*: Second-class Scholarship (Top 10%), Sichuan University.
 - *2024.09*: Second-class Scholarship (Top 10%), Sichuan University.
 
-# 📖 Educations
-- *2023.09 - expected 2027.06*, B.Eng. in Computer Science and Engineering, Sichuan University, Chengdu, China (GPA: 3.79/4.0).
 
+# 📖 Education
+- *2023.09 - expected 2027.06*, B.Eng. in Computer Science and Engineering, Sichuan University, Chengdu, China.
+- *expected 2027.09*, Incoming M.Sc. in Computer Science and Engineering, Peking University, Shenzhen, China.
 <!-- # 💬 Invited Talks
 - No invited talks yet.
 -->
