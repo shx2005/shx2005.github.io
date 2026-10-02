@@ -15,6 +15,17 @@ redirect_from:
 {% endif %}
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
+<div class="university-logos" role="group" aria-label="University affiliations">
+  <a class="university-logo" href="https://www.pku.edu.cn/" aria-label="Peking University（北京大学）">
+    <img src="{{ '/images/pku-emblem.png' | relative_url }}" alt="Peking University emblem" width="80" height="80" decoding="async">
+    <span>Peking University</span>
+  </a>
+  <a class="university-logo" href="https://www.scu.edu.cn/" aria-label="Sichuan University（四川大学）">
+    <img src="{{ '/images/scu-emblem.jpg' | relative_url }}" alt="Sichuan University emblem" width="80" height="80" decoding="async">
+    <span>Sichuan University</span>
+  </a>
+</div>
+
 
 I am **Haoxiang Sun**, an undergraduate student in **Computer Science and Engineering** at **Sichuan University** (September 2023 – expected June 2027), with a GPA of **3.8/4.0**.
 

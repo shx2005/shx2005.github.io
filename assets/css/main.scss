@@ -125,3 +125,44 @@ h1:before, .anchor:before {
 .cvpr-banner strong {
     color: #d35400;
 }
+
+.university-logos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin: 0.25rem 0 1.25rem;
+
+    @include breakpoint($medium) {
+        float: right;
+        margin: 0.25rem 0 1rem 1.5rem;
+    }
+}
+
+.page__content .university-logo {
+    display: flex;
+    flex: 0 0 104px;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    color: $text-color;
+    font-size: 0.75em;
+    line-height: 1.25;
+    text-align: center;
+    text-decoration: none;
+
+    img {
+        width: 80px;
+        height: 80px;
+        object-fit: contain;
+    }
+
+    &:hover,
+    &:focus-visible {
+        color: $link-color;
+        text-decoration: underline;
+
+        img {
+            box-shadow: none;
+        }
+    }
+}
