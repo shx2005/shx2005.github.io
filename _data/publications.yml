@@ -46,7 +46,7 @@
 - id: uniworld-design
   title: "UniWorld-Design: From Pixel Generation to Layer-Native Design"
   authors: "Zongjian Li, Zhiyuan Yan, Chenxu Bai, Chen Chen, <strong>Haoxiang Sun</strong>, Shaodong Wang, Feize Wu, Shenghai Yuan, Bin Lin, Zheyuan Liu, Yuwei Niu, Li Yuan"
-  venue: "arXiv preprint · 2026"
+  venue: "Technical Report · 2026"
   image: /images/publications/uniworld-design.jpg
   image_height: 425
   image_alt: "UniWorld-Design generates transparent RGBA assets and separates a Mid-Autumn Festival poster into editable semantic layers."

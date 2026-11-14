@@ -3,7 +3,7 @@
   text: "Joined <strong>StepFun</strong> as a pre-training intern."
 - date: "2026.08"
   datetime: "2026-08"
-  text: "Released <a href='#uniworld-design' target='_self'>UniWorld-Design</a>, our work on layer-native visual generation."
+  text: "Released the <a href='#uniworld-design' target='_self'>UniWorld-Design</a> technical report on layer-native visual generation."
 - date: "2026.06"
   datetime: "2026-06"
   text: "Released <a href='#v-zero' target='_self'>V-Zero</a> for answer-label-free visual reasoning."

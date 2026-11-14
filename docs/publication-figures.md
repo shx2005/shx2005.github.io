@@ -3,7 +3,8 @@
 The four publications were cross-checked against
 [Haoxiang Sun's Google Scholar profile](https://scholar.google.com/citations?user=MOgH2ksAAAAJ&hl=en)
 and the papers and author-maintained repositories on 2026-11-14.
-CVPR 2026 and Information Fusion are distinguished from the two arXiv preprints.
+CVPR 2026 and Information Fusion are distinguished from the V-Zero arXiv preprint
+and the UniWorld-Design technical report (as clarified by the author).
 The V-Zero release item uses its arXiv submission month, June 2026.
 
 Figures are taken from the author's papers, resized proportionally to 1200 pixels
