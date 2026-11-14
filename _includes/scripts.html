@@ -1,10 +1,11 @@
-<script src="assets/js/main.min.js"></script>
+<script src="{{ '/assets/js/main.min.js' | relative_url }}"></script>
 <script>
   $(function () {
     // Keep the personal section headings below the sticky navigation.
-    $(".masthead a[href^='#'], .personal-shortcuts a[href^='#']").smoothScroll({offset: -80});
+    $(".masthead a[href^='#'], .personal-shortcuts a[href^='#'], .site-footer a[href^='#']").smoothScroll({offset: -80});
   });
 </script>
+<script src="{{ '/assets/js/personal.js' | relative_url }}" defer></script>
 
 {% include analytics.html %}
 {% include fetch_google_scholar_stats.html %}

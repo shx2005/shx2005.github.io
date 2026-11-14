@@ -4,10 +4,16 @@
       <nav id="site-nav" class="greedy-nav">
         <button><div class="navicon"></div></button>
         <ul class="visible-links">
+          {% if page.academic_page %}
+          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ '/' | relative_url }}" target="_self">← 生活首页</a></li>
+          <li class="masthead__menu-item"><a href="#selected-publications" target="_self">Publications</a></li>
+          <li class="masthead__menu-item"><a href="#news" target="_self">News</a></li>
+          {% else %}
           <li class="masthead__menu-item masthead__menu-item--lg masthead__menu-home-item"><a href="#about-me" target="_self">首页 Home</a></li>
           {% for link in site.data.navigation.main %}
             <li class="masthead__menu-item"><a href="{{ link.url | escape }}" target="_self">{{ link.title }}</a></li>
           {% endfor %}
+          {% endif %}
         </ul>
         <ul class="hidden-links hidden"></ul>
       </nav>

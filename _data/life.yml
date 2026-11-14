@@ -10,19 +10,3 @@ artists:
   - 徐佳莹
   - 汪苏泷
 dream: "梦想是开一家自己的花店，或者咖啡店。"
-gallery_title: "近期喝的一些漂亮咖啡"
-# Real photographs provided by the owner; locations use their supplied labels.
-photo_slots:
-  - 生活随拍
-  - 咖啡日常
-photos:
-  - image: /images/life/chengdu-jinjiang-mancoffee.jpg
-    alt: "成都锦江漫咖啡，木桌上的一杯分层冰奶咖。"
-    caption: "成都 · 锦江 · 漫咖啡"
-    width: 1200
-    height: 1600
-  - image: /images/life/shenzhen-nanshan-coffee.jpg
-    alt: "深圳南山，靠窗木桌上的一杯冰奶咖。"
-    caption: "深圳 · 南山"
-    width: 1200
-    height: 1600

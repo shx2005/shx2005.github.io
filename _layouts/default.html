@@ -3,13 +3,13 @@ layout: compress
 ---
 
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="{% if page.life_page %}zh-CN{% else %}en{% endif %}" class="no-js">
   <head>
     {% include head.html %}
     {% include head/custom.html %}
   </head>
 
-  <body>
+  <body class="personal-homepage">
 
     {% include browser-upgrade.html %}
     {% include masthead.html %}
@@ -27,6 +27,13 @@ layout: compress
       </article>
     </div>
 
+    <footer class="site-footer">
+      <span>Haoxiang Sun <span aria-hidden="true">·</span> {% if page.academic_page %}Research{% else %}生活与日常{% endif %}</span>
+      <a href="#about-me" target="_self">回到顶部 ↑</a>
+    </footer>
+    {% unless page.academic_page %}
+    <a class="academic-shortcut" href="{{ '/research/' | relative_url }}" target="_self">学术主页 <span aria-hidden="true">↗</span></a>
+    {% endunless %}
     {% include scripts.html %}
 
   </body>

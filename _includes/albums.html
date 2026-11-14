@@ -1,0 +1,47 @@
+<section class="personal-gallery" id="albums" aria-labelledby="moments-title" data-albums>
+  <div class="album-heading">
+    <div class="personal-section-title">
+      <p class="personal-eyebrow">LITTLE MOMENTS</p>
+      <h2 id="moments-title">生活影集</h2>
+    </div>
+    <span class="album-heading__note">一些沿途，一些日常。</span>
+  </div>
+  <div class="album-tabs" role="tablist" aria-label="选择相册">
+    {% for album in site.data.albums %}
+    <button type="button" id="tab-{{ album.id }}" role="tab" aria-controls="panel-{{ album.id }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" tabindex="{% if forloop.first %}0{% else %}-1{% endif %}" data-album-tab="{{ album.id }}">{{ album.title }}<span class="album-tab-count" aria-hidden="true">{{ album.photos.size }}</span></button>
+    {% endfor %}
+  </div>
+  {% for album in site.data.albums %}
+  <div class="album-panel" id="panel-{{ album.id }}" role="tabpanel" aria-labelledby="tab-{{ album.id }}" data-album-panel="{{ album.id }}" {% unless forloop.first %}hidden{% endunless %}>
+    {% if album.photos.size > 0 %}
+    <div class="album-track" id="track-{{ album.id }}" tabindex="0" role="group" aria-label="{{ album.title }}，可左右滑动，或用方向键切换" data-album-track>
+      {% for photo in album.photos %}
+      <figure class="album-slide" role="group" aria-roledescription="照片" aria-label="第 {{ forloop.index }} 张，共 {{ album.photos.size }} 张" data-slide>
+        <a class="album-photo-link" href="{{ photo.image | relative_url }}" aria-label="放大查看：{{ photo.caption | escape }}">
+          <img src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async" draggable="false">
+        </a>
+        <figcaption><span class="album-caption"><span>{{ photo.caption | escape }}</span>{% if photo.date %}<time datetime="{{ photo.datetime }}">{{ photo.date }}</time>{% endif %}</span><span class="album-slide__number" aria-hidden="true">{% if forloop.index < 10 %}0{% endif %}{{ forloop.index }}</span></figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+    <div class="album-controls" data-album-controls hidden>
+      <div class="album-dots" aria-label="选择照片">
+        {% for photo in album.photos %}<button type="button" class="album-dot" aria-label="查看第 {{ forloop.index }} 张：{{ photo.caption | escape }}" aria-current="{% if forloop.first %}true{% else %}false{% endif %}" data-slide-to="{{ forloop.index0 }}"><span></span></button>{% endfor %}
+      </div>
+      <span class="album-counter" aria-live="polite" aria-atomic="true" data-album-counter>01 / {% if album.photos.size < 10 %}0{% endif %}{{ album.photos.size }}</span>
+      <div class="album-arrows">
+        <button type="button" class="album-arrow" aria-label="上一张照片" aria-controls="track-{{ album.id }}" data-album-prev disabled><span aria-hidden="true">←</span></button>
+        <button type="button" class="album-arrow" aria-label="下一张照片" aria-controls="track-{{ album.id }}" data-album-next><span aria-hidden="true">→</span></button>
+      </div>
+    </div>
+    <p class="album-hint">左右滑动，点击照片放大查看</p>
+    {% else %}
+    <div class="album-empty">
+      <svg viewBox="0 0 80 60" aria-hidden="true" focusable="false"><rect x="5" y="5" width="70" height="50" rx="8"/><path d="m8 46 20-23 19 22 12-14 14 17"/><circle cx="57" cy="19" r="5"/></svg>
+      <p>去过的一些地方</p>
+      <span>照片待补充</span>
+    </div>
+    {% endif %}
+  </div>
+  {% endfor %}
+</section>

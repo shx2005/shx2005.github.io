@@ -1,0 +1,67 @@
+- id: places
+  title: "去过的一些地方"
+  label: "PLACES / 沿途"
+  photos:
+    - image: /images/life/qingdao-shibei-202610.jpg
+      alt: "青岛的秋日街头，阳光穿过树叶，行人走过地铁入口。"
+      caption: "青岛 · 市北区"
+      date: "2026.10"
+      datetime: "2026-10"
+      width: 1200
+      height: 1600
+    - image: /images/life/beijing-haidian-202608.jpg
+      alt: "北京傍晚的街道，车流和路灯映在蓝调天色里。"
+      caption: "北京 · 海淀区"
+      date: "2026.08"
+      datetime: "2026-08"
+      width: 1200
+      height: 1600
+    - image: /images/life/shenzhen-nanshan-202607.jpg
+      alt: "深圳暮色中的建筑与庭院，宽阔屋檐下亮起灯光。"
+      caption: "深圳 · 南山区"
+      date: "2026.07"
+      datetime: "2026-07"
+      width: 1600
+      height: 1200
+    - image: /images/life/hongkong-victoria-peak-202606.jpg
+      alt: "从香港太平山俯瞰海港与层叠的高楼。"
+      caption: "香港 · 太平山"
+      date: "2026.06"
+      datetime: "2026-06"
+      width: 1200
+      height: 1600
+    - image: /images/life/california-los-angeles-202606.jpg
+      alt: "洛杉矶海边，沙滩上的行李箱、飞鸟和涌起的海浪。"
+      caption: "加利福尼亚 · 洛杉矶"
+      date: "2026.06"
+      datetime: "2026-06"
+      width: 1200
+      height: 1600
+    - image: /images/life/colorado-denver-202606.jpg
+      alt: "丹佛街头的公交车，背后是金色穹顶的建筑。"
+      caption: "科罗拉多 · 丹佛"
+      date: "2026.06"
+      datetime: "2026-06"
+      width: 1200
+      height: 1600
+    - image: /images/life/xian-xingqing-202605.jpg
+      alt: "西安树荫下的教学楼，行人与骑行者从门前经过。"
+      caption: "西安 · 兴庆区"
+      date: "2026.05"
+      datetime: "2026-05"
+      width: 1600
+      height: 1200
+- id: coffee
+  title: "近期喝过的咖啡"
+  label: "COFFEE / 日常"
+  photos:
+    - image: /images/life/chengdu-jinjiang-mancoffee.jpg
+      alt: "成都锦江漫咖啡，木桌上的一杯分层冰奶咖。"
+      caption: "成都 · 锦江 · 漫咖啡"
+      width: 1200
+      height: 1600
+    - image: /images/life/shenzhen-nanshan-coffee.jpg
+      alt: "深圳南山，靠窗木桌上的一杯冰奶咖。"
+      caption: "深圳 · 南山"
+      width: 1200
+      height: 1600

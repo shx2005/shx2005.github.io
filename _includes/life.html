@@ -1,11 +1,11 @@
 <div class="personal-space" lang="zh-CN">
   <header class="personal-intro">
-    <p class="personal-eyebrow">LIFE &amp; RESEARCH</p>
+    <p class="personal-eyebrow">LIFE, COFFEE &amp; LITTLE MOMENTS</p>
     <h1>{{ site.data.life.greeting }}</h1>
     <p class="personal-intro__text">{{ site.data.life.intro }}</p>
     <nav class="personal-shortcuts" aria-label="探索主页">
       <a href="#life" target="_self">生活里的喜欢 <span aria-hidden="true">↓</span></a>
-      <a href="#research" target="_self">研究与论文 <span aria-hidden="true">↓</span></a>
+      <a href="#albums" target="_self">翻翻生活影集 <span aria-hidden="true">↓</span></a>
     </nav>
   </header>
 
@@ -21,7 +21,7 @@
 
   <section class="personal-life" id="life" aria-labelledby="life-title">
     <div class="personal-section-title">
-      <p class="personal-eyebrow">BEYOND RESEARCH</p>
+      <p class="personal-eyebrow">THE THINGS I LOVE</p>
       <h2 id="life-title">生活里的一些喜欢</h2>
     </div>
     <div class="personal-interests">
@@ -56,30 +56,5 @@
     </section>
   </section>
 
-  <section class="personal-gallery" aria-labelledby="moments-title">
-    <div class="personal-section-title">
-      <p class="personal-eyebrow">COFFEE / 咖啡</p>
-      <h2 id="moments-title">{{ site.data.life.gallery_title | escape }}</h2>
-    </div>
-    <div class="personal-photos">
-      {% for photo in site.data.life.photos %}
-      <figure>
-        <a href="{{ photo.image | relative_url }}" aria-label="查看照片：{{ photo.alt | escape }}">
-          <img src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async">
-        </a>
-        <figcaption>{{ photo.caption | escape }}</figcaption>
-      </figure>
-      {% else %}
-      {% for label in site.data.life.photo_slots %}
-      <figure class="personal-photo-slot">
-        <div class="personal-photo-slot__frame" role="img" aria-label="{{ label | escape }}，照片待补充">
-          <span aria-hidden="true">＋</span>
-          <p>照片待补充</p>
-        </div>
-        <figcaption>{{ label | escape }}</figcaption>
-      </figure>
-      {% endfor %}
-      {% endfor %}
-    </div>
-  </section>
+  {% include albums.html %}
 </div>

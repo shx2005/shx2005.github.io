@@ -130,33 +130,6 @@
   .personal-dream__text { margin: 0; font-size: 1.2rem; font-weight: 500; line-height: 1.85; }
   .personal-flower-drawing { flex: 0 0 3.6rem; width: 3.6rem; height: 4.8rem; color: #8f9b7a; }
 
-  .personal-photos {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.2rem;
-    max-width: 44rem;
-    margin: 0 auto;
-
-    figure { display: block; margin: 0; }
-    img { display: block; width: 100%; height: auto; border-radius: 5px; }
-    figcaption { margin-top: 0.5rem; color: #7c847e; font-size: 0.75rem; line-height: 1.7; }
-  }
-
-  .personal-photo-slot__frame {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    aspect-ratio: 4 / 3;
-    background: #faf9f6;
-    border: 1px dashed #d9dcd3;
-    border-radius: 5px;
-    color: #969e90;
-
-    span { font-size: 1.7rem; font-weight: 300; }
-    p { margin: 0.35rem 0 0; font-size: 0.75rem; }
-  }
-
   .research-heading {
     clear: both;
     margin: 3rem 0 1.2rem;
@@ -173,7 +146,7 @@
   @media (max-width: 640px) {
     .personal-intro { padding-top: 0.75rem; }
     .personal-intro h1 { font-size: 1.8rem; }
-    .personal-interests, .personal-photos { grid-template-columns: minmax(0, 1fr); }
+    .personal-interests { grid-template-columns: minmax(0, 1fr); }
     .personal-interest { min-height: 8.5rem; }
     .personal-dream__text { font-size: 1.05rem; }
     .personal-flower-drawing { flex-basis: 2.7rem; width: 2.7rem; }
