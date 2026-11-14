@@ -135,8 +135,31 @@ h1:before, .anchor:before {
 
 .visitor-map__widget {
     width: 100%;
-    max-width: 480px;
+    max-width: 400px;
     margin: 0 auto;
+    padding: 0.75rem;
+    background: #f8fafc;
+    border: 1px solid $border-color;
+    border-radius: 8px;
+
+    #mapmyvisitors-widget {
+        max-width: 100%;
+        font-family: $global-font-family;
+
+        .mapmyvisitors-visitors,
+        .mapmyvisitors-date {
+            font-family: inherit;
+        }
+
+        .mapmyvisitors-visitors {
+            padding: 0.25rem 0 0.5rem;
+        }
+
+        &:focus-visible {
+            outline: 2px solid $link-color;
+            outline-offset: 4px;
+        }
+    }
 
     iframe,
     img,

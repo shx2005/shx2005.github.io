@@ -15,7 +15,7 @@ google_scholar_stats_use_cdn : true
 # Use the code generated specifically for https://shx2005.github.io/.
 # Leave empty to hide the entire section until the widget is configured.
 visitor_map:
-  script_url: "https://mapmyvisitors.com/map.js?d=pzWeCK_gdLhtjGN-ZQJXvs57Y5e70Py26WU6xGa0FkY&cl=ffffff&w=a"
+  script_url: "https://mapmyvisitors.com/map.js?cl=dce3e8&w=a&t=tt&d=pzWeCK_gdLhtjGN-ZQJXvs57Y5e70Py26WU6xGa0FkY&co=f8fafc&cmo=6d8eaf&cmn=224b8d&ct=6b737b"
   script_id: "mapmyvisitors"
 
 # google analytics
