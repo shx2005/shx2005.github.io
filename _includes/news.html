@@ -1,0 +1,15 @@
+<ul class="news-list">
+  {% for item in site.data.news limit:5 %}
+  <li><time datetime="{{ item.datetime }}">{{ item.date }}</time><span>{{ item.text }}</span></li>
+  {% endfor %}
+</ul>
+{% if site.data.news.size > 5 %}
+<details class="news-archive">
+  <summary>Earlier news</summary>
+  <ul class="news-list">
+    {% for item in site.data.news offset:5 %}
+    <li><time datetime="{{ item.datetime }}">{{ item.date }}</time><span>{{ item.text }}</span></li>
+    {% endfor %}
+  </ul>
+</details>
+{% endif %}

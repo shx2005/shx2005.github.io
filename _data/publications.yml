@@ -1,0 +1,58 @@
+- id: dr-seg
+  title: "Dr. Seg: Revisiting GRPO Training for Visual Large Language Models through Perception-Oriented Design"
+  authors: "<strong>Haoxiang Sun</strong>, Tao Wang, Chenwei Tang, Li Yuan, Jiancheng Lv"
+  venue: "CVPR 2026"
+  image: /images/publications/dr-seg.jpg
+  image_height: 482
+  image_alt: "Dr. Seg explores multiple visual cues with Look-to-Confirm and correctly segments all six black piano keys."
+  figure_url: https://arxiv.org/html/2603.00152v2#Sx1.F8
+  figure_caption: "Look-to-Confirm · Fig. 8"
+  summary: "Perception-oriented GRPO with Look-to-Confirm exploration and distribution-ranked rewards for visual segmentation."
+  links:
+    - {label: Paper, url: "https://arxiv.org/abs/2603.00152"}
+    - {label: Code, url: "https://github.com/eVI-group-SCU/Dr-Seg"}
+    - {label: Model, url: "https://huggingface.co/hao05/Dr_Seg"}
+
+- id: v-zero
+  title: "V-Zero: Answer-Label-Free On-Policy Distillation with Contrastive Evidence Gating for Fine-Grained Visual Reasoning"
+  authors: "<strong>Haoxiang Sun</strong>*, Zhihang Yi*, Langxuan Deng, Yuhao Zhou, Peiqi Jia, Jian Zhao, Li Yuan, Jiancheng Lv, Tao Wang"
+  venue: "arXiv preprint · 2026"
+  image: /images/publications/v-zero.jpg
+  image_height: 541
+  image_alt: "V-Zero contrasts relevant and irrelevant visual evidence to gate on-policy distillation of student reasoning trajectories."
+  figure_url: https://arxiv.org/html/2606.25319v1#Sx2.F2
+  figure_caption: "Contrastive evidence gating · Fig. 2"
+  summary: "Contrasting positive and negative visual evidence guides fine-grained reasoning without annotated answer labels."
+  links:
+    - {label: Paper, url: "https://arxiv.org/abs/2606.25319"}
+    - {label: Code, url: "https://github.com/eVI-group-SCU/V-Zero"}
+    - {label: Model, url: "https://huggingface.co/hao05/v-zero-4b"}
+    - {label: Dataset, url: "https://huggingface.co/datasets/hao05/v-zero-5k"}
+
+- id: structure-to-synergy
+  title: "From Structure to Synergy: A Survey of Vision-Language Perception Paradigm Evolution in Multimodal Large Language Models"
+  authors: "<strong>Haoxiang Sun</strong>, Tao Wang, Li Yuan, Jian Zhao, Jiancheng Lv"
+  venue: "Information Fusion · 2026"
+  image: /images/publications/structure-to-synergy.jpg
+  image_height: 906
+  image_alt: "Five stages of multimodal perception, from encoder and decoder changes to adaptive processing, architecture-free strategies, and unified perception."
+  figure_url: https://arxiv.org/html/2606.26196v1#S2.F1
+  figure_caption: "Five-stage perception taxonomy · Fig. 1"
+  summary: "A five-stage taxonomy tracing multimodal perception from structural modifications to unified, synergistic systems."
+  links:
+    - {label: Paper, url: "https://arxiv.org/abs/2606.26196"}
+    - {label: Journal, url: "https://doi.org/10.1016/j.inffus.2026.104285"}
+
+- id: uniworld-design
+  title: "UniWorld-Design: From Pixel Generation to Layer-Native Design"
+  authors: "Zongjian Li, Zhiyuan Yan, Chenxu Bai, Chen Chen, <strong>Haoxiang Sun</strong>, Shaodong Wang, Feize Wu, Shenghai Yuan, Bin Lin, Zheyuan Liu, Yuwei Niu, Li Yuan"
+  venue: "arXiv preprint · 2026"
+  image: /images/publications/uniworld-design.jpg
+  image_height: 425
+  image_alt: "UniWorld-Design generates transparent RGBA assets and separates a Mid-Autumn Festival poster into editable semantic layers."
+  figure_url: https://arxiv.org/html/2608.03971v1#S0.F1
+  figure_caption: "RGBA generation & decomposition · Fig. 1"
+  summary: "Generate transparent assets and decompose images into complete, editable RGBA layers with text instructions."
+  links:
+    - {label: Paper, url: "https://arxiv.org/abs/2608.03971"}
+    - {label: Project, url: "https://rabbitvis.rabbitpre.com/blog"}

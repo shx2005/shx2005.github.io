@@ -1,0 +1,20 @@
+<div class="publications">
+  {% for paper in site.data.publications %}
+  <article class="publication" id="{{ paper.id }}" aria-labelledby="{{ paper.id }}-title">
+    <a class="publication__figure" href="{{ paper.figure_url }}" aria-label="View the figure in {{ paper.title | escape }}">
+      <img src="{{ paper.image | relative_url }}" alt="{{ paper.image_alt | escape }}" loading="lazy" decoding="async" width="1200" height="{{ paper.image_height }}">
+      <span class="publication__caption">{{ paper.figure_caption | escape }}</span>
+    </a>
+    <div class="publication__body">
+      <p class="publication__venue">{{ paper.venue }}</p>
+      <h2 class="publication__title" id="{{ paper.id }}-title"><a href="{{ paper.links.first.url }}">{{ paper.title }}</a></h2>
+      <p class="publication__authors">{{ paper.authors }}</p>
+      <p class="publication__summary">{{ paper.summary }}</p>
+      <nav class="publication__links" aria-label="Resources for {{ paper.id }}">
+        {% for link in paper.links %}<a href="{{ link.url }}">{{ link.label }}</a>{% endfor %}
+      </nav>
+    </div>
+  </article>
+  {% endfor %}
+</div>
+<p class="publication-note">* Equal contribution. Full publication list on <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>.</p>
