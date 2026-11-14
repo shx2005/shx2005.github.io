@@ -1,0 +1,172 @@
+/* Personal notes use warm neutrals; the research section retains its blue links. */
+.page__content {
+  .personal-space {
+    font-family: $global-font-family, "PingFang SC", "Microsoft YaHei", sans-serif;
+    color: #414a46;
+  }
+
+  .personal-eyebrow {
+    margin: 0 0 0.8rem;
+    color: #7c847e;
+    font-size: 0.65rem;
+    font-weight: 600;
+    letter-spacing: 0.14em;
+    line-height: 1.6;
+  }
+
+  .personal-intro {
+    padding: 1.2rem 0 1.6rem;
+
+    h1 {
+      margin: 0 0 1rem;
+      padding: 0;
+      border: 0;
+      font-size: 2.15rem;
+      font-weight: 600;
+      letter-spacing: -0.04em;
+      line-height: 1.4;
+
+      &:before { display: none; }
+    }
+  }
+
+  .personal-intro__text {
+    max-width: 35rem;
+    margin-bottom: 1.3rem;
+    color: #67716b;
+    font-size: 1rem;
+    line-height: 1.9;
+  }
+
+  .personal-shortcuts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem 1.4rem;
+    font-size: 0.8rem;
+
+    a {
+      color: #526c5e;
+      text-decoration: none;
+      border-bottom: 1px solid #d5ded7;
+      padding-bottom: 0.2rem;
+
+      &:hover, &:focus-visible { border-color: currentColor; }
+    }
+  }
+
+  .personal-now {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1.15rem 0;
+    border-top: 1px solid #e6e9e5;
+    border-bottom: 1px solid #e6e9e5;
+
+    h2 { margin: 0 0 0.35rem; font-size: 0.9rem; }
+    h2 span { margin-left: 0.5rem; color: #8a918c; font-size: 0.6rem; letter-spacing: 0.1em; }
+    p { margin: 0; color: #7c847e; font-size: 0.75rem; }
+  }
+
+  .personal-cities {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.9rem;
+
+    li { margin: 0; }
+    li + li:before { content: "·"; margin-right: 0.65rem; color: #b4bcb5; }
+  }
+
+  .personal-life, .personal-gallery { margin-top: 2rem; scroll-margin-top: 5rem; }
+  .personal-section-title { margin-bottom: 1rem; }
+  .personal-section-title .personal-eyebrow { margin-bottom: 0.4rem; }
+  .personal-section-title h2 { margin: 0; font-size: 1.15rem; font-weight: 600; }
+
+  .personal-interests { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  .personal-interest {
+    position: relative;
+    min-height: 10rem;
+    padding: 1.3rem;
+    border-radius: 6px;
+
+    h3 { margin: 1rem 0 0.6rem; font-size: 1.15rem; font-weight: 500; }
+    p { margin: 0; font-size: 0.8rem; line-height: 1.7; }
+  }
+
+  .personal-interest__index { font-size: 0.6rem; letter-spacing: 0.12em; }
+  .personal-interest--coffee { background: #f7f2eb; color: #775d48; padding-right: 6rem; }
+  .personal-interest--music { background: #f0f4f1; color: #536a5d; }
+  .personal-coffee-drawing { position: absolute; bottom: 1.3rem; right: 1rem; width: 4.8rem; height: 4rem; color: #b39a7e; }
+  .personal-artists {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.85rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.85rem;
+
+    li { margin: 0; }
+  }
+
+  .personal-dream {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.25rem;
+    margin-top: 1rem;
+    padding: 1.5rem 1.3rem;
+    border: 1px solid #e4e8df;
+    border-radius: 6px;
+
+    .personal-eyebrow { color: #899277; margin-bottom: 0.7rem; }
+  }
+
+  .personal-dream__text { margin: 0; font-size: 1.2rem; font-weight: 500; line-height: 1.85; }
+  .personal-flower-drawing { flex: 0 0 3.6rem; width: 3.6rem; height: 4.8rem; color: #8f9b7a; }
+
+  .personal-photos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.2rem;
+
+    figure { display: block; margin: 0; }
+    img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 5px; }
+    figcaption { margin-top: 0.5rem; color: #7c847e; font-size: 0.75rem; line-height: 1.7; }
+  }
+
+  .research-heading {
+    clear: both;
+    margin: 3rem 0 1.2rem;
+    padding-top: 2rem;
+    border-top: 1px solid $border-color;
+    scroll-margin-top: 4rem;
+
+    .personal-eyebrow { color: $gray; margin-bottom: 0.5rem; }
+    h1 { margin: 0; padding: 0; border: 0; font-size: 1.45rem; }
+    h1:before { display: none; }
+    h1 span { margin-left: 0.5rem; color: $gray; font-size: 0.85rem; font-weight: 400; }
+  }
+
+  @media (max-width: 640px) {
+    .personal-intro { padding-top: 0.75rem; }
+    .personal-intro h1 { font-size: 1.8rem; }
+    .personal-interests, .personal-photos { grid-template-columns: minmax(0, 1fr); }
+    .personal-interest { min-height: 8.5rem; }
+    .personal-dream__text { font-size: 1.05rem; }
+    .personal-flower-drawing { flex-basis: 2.7rem; width: 2.7rem; }
+    .personal-now { align-items: flex-start; }
+  }
+}
+
+/* Keep all three short navigation links accessible on phones. */
+.masthead .masthead__menu-home-item { display: block !important; }
+@media (max-width: 640px) {
+  .masthead__menu-item--lg { padding-right: 0.3em; }
+  .masthead .greedy-nav .visible-links a { margin-left: 0.5rem; margin-right: 0.5rem; font-size: 0.75rem; }
+}

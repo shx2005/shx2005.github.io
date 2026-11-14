@@ -10,6 +10,13 @@ redirect_from:
 
 <div id="about-me" class="intro-anchor"></div>
 
+{% include life.html %}
+
+<div class="research-heading" id="research">
+  <p class="personal-eyebrow">RESEARCH &amp; EXPLORATION</p>
+  <h1>研究与探索 <span>Research</span></h1>
+</div>
+
 <div class="university-logos" role="group" aria-label="University affiliations">
   <a class="university-logo" href="https://www.pku.edu.cn/" aria-label="Peking University（北京大学）">
     <img src="{{ '/images/pku-emblem.png' | relative_url }}" alt="Peking University emblem" width="80" height="80" decoding="async">

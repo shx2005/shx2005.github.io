@@ -1,4 +1,10 @@
 <script src="assets/js/main.min.js"></script>
+<script>
+  $(function () {
+    // Keep the personal section headings below the sticky navigation.
+    $(".masthead a[href^='#'], .personal-shortcuts a[href^='#']").smoothScroll({offset: -80});
+  });
+</script>
 
 {% include analytics.html %}
 {% include fetch_google_scholar_stats.html %}

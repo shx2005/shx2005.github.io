@@ -1,2 +1,5 @@
-# Main navigation links are intentionally hidden.
-main: []
+main:
+  - title: "生活 Life"
+    url: "#life"
+  - title: "研究 Research"
+    url: "#research"

@@ -1,0 +1,77 @@
+<div class="personal-space" lang="zh-CN">
+  <header class="personal-intro">
+    <p class="personal-eyebrow">LIFE &amp; RESEARCH</p>
+    <h1>{{ site.data.life.greeting }}</h1>
+    <p class="personal-intro__text">{{ site.data.life.intro }}</p>
+    <nav class="personal-shortcuts" aria-label="探索主页">
+      <a href="#life" target="_self">生活里的喜欢 <span aria-hidden="true">↓</span></a>
+      <a href="#research" target="_self">研究与论文 <span aria-hidden="true">↓</span></a>
+    </nav>
+  </header>
+
+  <section class="personal-now" aria-labelledby="now-title">
+    <div>
+      <h2 id="now-title">最近 <span>NOW</span></h2>
+      <p>在三个城市之间穿梭。</p>
+    </div>
+    <ul class="personal-cities" aria-label="常出没的城市">
+      {% for city in site.data.life.cities %}<li>{{ city }}</li>{% endfor %}
+    </ul>
+  </section>
+
+  <section class="personal-life" id="life" aria-labelledby="life-title">
+    <div class="personal-section-title">
+      <p class="personal-eyebrow">BEYOND RESEARCH</p>
+      <h2 id="life-title">生活里的一些喜欢</h2>
+    </div>
+    <div class="personal-interests">
+      <section class="personal-interest personal-interest--coffee" aria-labelledby="coffee-title">
+        <span class="personal-interest__index" aria-hidden="true">01 / COFFEE</span>
+        <h3 id="coffee-title">一杯{{ site.data.life.coffee }}</h3>
+        <p>说到咖啡，我偏爱{{ site.data.life.coffee }}。</p>
+        <svg class="personal-coffee-drawing" viewBox="0 0 120 100" aria-hidden="true" focusable="false">
+          <path d="M25 39h56v23c0 17-12 25-28 25S25 79 25 62V39Zm56 5h7c18 0 18 25 0 25h-9M17 92h73M42 29c-8-8 8-10 0-19M61 29c-8-8 8-10 0-19" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </section>
+      <section class="personal-interest personal-interest--music" aria-labelledby="music-title">
+        <span class="personal-interest__index" aria-hidden="true">02 / MUSIC</span>
+        <h3 id="music-title">歌单里的常客</h3>
+        <ul class="personal-artists" aria-label="喜欢的歌手">
+          {% for artist in site.data.life.artists %}<li>{{ artist }}</li>{% endfor %}
+        </ul>
+      </section>
+    </div>
+    <section class="personal-dream" aria-labelledby="dream-title">
+      <div>
+        <p class="personal-eyebrow" id="dream-title">SOMEDAY / 一个梦想</p>
+        <p class="personal-dream__text">{{ site.data.life.dream }}</p>
+      </div>
+      <svg class="personal-flower-drawing" viewBox="0 0 100 130" aria-hidden="true" focusable="false">
+        <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M50 65v53M50 98C25 98 21 84 20 76c18-1 30 10 30 22ZM50 111c23 0 29-14 31-24-18 0-31 13-31 24Z"/>
+          <path d="M50 36C29 12 17 34 35 47 7 51 22 76 41 61c-2 28 25 28 20 1 23 14 35-12 8-16 19-19-5-35-19-10Z"/>
+          <circle cx="51" cy="49" r="8"/>
+        </g>
+      </svg>
+    </section>
+  </section>
+
+  {% if site.data.life.photos.size > 0 %}
+  <section class="personal-gallery" aria-labelledby="moments-title">
+    <div class="personal-section-title">
+      <p class="personal-eyebrow">LITTLE MOMENTS</p>
+      <h2 id="moments-title">生活碎片</h2>
+    </div>
+    <div class="personal-photos">
+      {% for photo in site.data.life.photos %}
+      <figure>
+        <a href="{{ photo.image | relative_url }}" aria-label="查看照片：{{ photo.alt | escape }}">
+          <img src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async">
+        </a>
+        <figcaption>{{ photo.caption | escape }}</figcaption>
+      </figure>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+</div>

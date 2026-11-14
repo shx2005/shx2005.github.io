@@ -1,0 +1,16 @@
+greeting: "你好，我是浩翔。"
+intro: "这里有研究，也有奶咖、音乐，和生活里的小小梦想。"
+cities:
+  - 北京
+  - 成都
+  - 深圳
+coffee: "奶咖"
+artists:
+  - 方大同
+  - 徐佳莹
+  - 汪苏泷
+dream: "梦想是开一家自己的花店，或者咖啡店。"
+# Add only the owner's real photographs, with a local image path and caption.
+# Example fields: image: /images/life/filename.jpg, alt: ..., caption: ...
+# The gallery is omitted entirely until photographs are provided.
+photos: []
