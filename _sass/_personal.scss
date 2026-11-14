@@ -162,18 +162,15 @@
 }
 
 .page__content .personal-notes {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 1rem;
-  margin-top: 2.5rem;
-  .personal-note { padding: 1.5rem; border: 1px solid #e1e6d8; border-radius: 14px; background: #fffefa; min-width: 0; }
-  h2 { scroll-margin-top: 6rem; margin: 0 0 1rem; padding: 0; border: 0; color: #496049; font-size: 1.0625rem; font-weight: 600; line-height: 1.6; }
-  p, ol { margin: 0; color: #67735f; font-size: 1rem; line-height: 1.85; overflow-wrap: anywhere; }
+  .personal-note { margin-top: 3rem; min-width: 0; }
+  .personal-section-title h2 { scroll-margin-top: 6rem; }
+  .personal-note__body { padding: 1.4rem; border: 1px solid #e2e5d9; border-radius: 14px; background: #f6f6ef; }
+  .personal-note__body p, ol { margin: 0; color: #67716b; font-size: 1rem; line-height: 1.85; overflow-wrap: anywhere; }
   ol { padding-left: 1.4rem; }
-  li { padding-left: .2rem; margin-bottom: .45rem; }
+  li { padding-left: .2rem; margin-bottom: .6rem; }
   li:last-child { margin-bottom: 0; }
   li::marker { color: #8b9a7f; font-variant-numeric: tabular-nums; }
   @media (max-width: 640px) {
-    .personal-note { padding: 1.25rem; }
+    .personal-note__body { padding: 1.25rem; }
   }
 }
