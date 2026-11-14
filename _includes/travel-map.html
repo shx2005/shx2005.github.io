@@ -1,0 +1,61 @@
+<section class="travel-section" id="travel" aria-labelledby="travel-title" data-travel-map data-maps-base="{{ '/assets/maps/' | relative_url }}" data-leaflet-js="{{ '/assets/vendor/leaflet/leaflet.js' | relative_url }}" data-leaflet-css="{{ '/assets/vendor/leaflet/leaflet.css' | relative_url }}">
+  <div class="travel-heading">
+    <div class="personal-section-title">
+      <p class="personal-eyebrow">TRAVEL MAP</p>
+      <h2 id="travel-title">走过的地方</h2>
+    </div>
+    <p class="travel-count" data-travel-count>中国 · {{ site.data.travel.china.size }} 个省级地区</p>
+  </div>
+  <div class="travel-card">
+    <div class="travel-toolbar">
+      <div class="travel-modes" role="group" aria-label="旅行地图模式">
+        <button type="button" data-map-mode="china" aria-pressed="true">中国</button>
+        <button type="button" data-map-mode="world" aria-pressed="false">世界</button>
+      </div>
+      <div class="travel-legend"><span><i class="is-visited"></i>去过</span><span><i></i>还没去过</span></div>
+    </div>
+    <div class="travel-map-wrap">
+      <div id="travel-map-canvas" class="travel-map-canvas" role="region" aria-label="去过的地方地图，可使用方向键移动，加减键缩放" tabindex="0"></div>
+      <div class="travel-loading" data-map-loading>
+        <span data-map-status role="status">地图将在靠近时加载</span>
+        <button type="button" data-map-retry hidden>重新加载</button>
+      </div>
+    </div>
+    <div class="travel-map-actions">
+      <div class="travel-focus" role="group" aria-label="快速定位" data-world-only hidden>
+        <button type="button" data-map-focus="china">看中国</button>
+        <button type="button" data-map-focus="usa">看美国</button>
+        <button type="button" data-map-focus="japan">看日本</button>
+      </div>
+      <button class="travel-reset" type="button" data-map-reset>重置视图 ↺</button>
+    </div>
+    <div class="travel-selection" aria-live="polite" aria-atomic="true">
+      <strong data-map-selection-title>选择地区</strong>
+      <span data-map-selection-note>点击地图或下方地名查看。</span>
+    </div>
+  </div>
+  <p class="travel-hint">拖动地图 · 用 + / − 缩放 · 点击地区查看</p>
+  <details class="travel-places">
+    <summary>我的足迹清单 <span>点击地名定位 ↗</span></summary>
+    <div class="travel-place-group">
+      <h3>中国 <span>{{ site.data.travel.china.size }} 个省级地区</span></h3>
+      <div class="travel-region-list">
+        {% for place in site.data.travel.china %}<button type="button" data-region-id="{{ place.id }}" data-region-group="china" data-region-name="{{ place.name }}">{{ place.name }}</button>{% endfor %}
+      </div>
+    </div>
+    <div class="travel-place-group" data-world-only hidden>
+      <h3>美国 <span>{{ site.data.travel.usa.size }} 个州</span></h3>
+      <div class="travel-region-list">
+        {% for place in site.data.travel.usa %}<button type="button" data-region-id="{{ place.id }}" data-region-group="usa" data-region-name="{{ place.name }}">{{ place.name }}</button>{% endfor %}
+      </div>
+    </div>
+    <div class="travel-place-group" data-world-only hidden>
+      <h3>日本 <span>{{ site.data.travel.japan.size }} 个都道府县</span></h3>
+      <div class="travel-region-list">
+        {% for place in site.data.travel.japan %}<button type="button" data-region-id="{{ place.id }}" data-region-group="japan" data-region-name="{{ place.name }}" data-region-city="{{ place.city }}">{{ place.name }}{% if place.city == '名古屋' %} · 名古屋{% endif %}</button>{% endfor %}
+      </div>
+      <p class="travel-admin-note">按都道府县记录：名古屋在爱知县，横滨在神奈川县；富士与静冈同属静冈县。</p>
+    </div>
+  </details>
+  <noscript><p class="travel-hint">开启 JavaScript 可使用交互地图；足迹清单仍可展开查看。</p><style>.travel-section [data-world-only] { display: block !important; }</style></noscript>
+</section>

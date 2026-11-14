@@ -5,19 +5,10 @@
     <p class="personal-intro__text">{{ site.data.life.intro }}</p>
     <nav class="personal-shortcuts" aria-label="探索主页">
       <a href="#life" target="_self">生活里的喜欢 <span aria-hidden="true">↓</span></a>
+      <a href="#travel" target="_self">看看旅行足迹 <span aria-hidden="true">↓</span></a>
       <a href="#albums" target="_self">翻翻生活影集 <span aria-hidden="true">↓</span></a>
     </nav>
   </header>
-
-  <section class="personal-now" aria-labelledby="now-title">
-    <div>
-      <h2 id="now-title">最近 <span>NOW</span></h2>
-      <p>在三个城市之间穿梭。</p>
-    </div>
-    <ul class="personal-cities" aria-label="常出没的城市">
-      {% for city in site.data.life.cities %}<li>{{ city }}</li>{% endfor %}
-    </ul>
-  </section>
 
   <section class="personal-life" id="life" aria-labelledby="life-title">
     <div class="personal-section-title">
@@ -56,5 +47,6 @@
     </section>
   </section>
 
+  {% include travel-map.html %}
   {% include albums.html %}
 </div>

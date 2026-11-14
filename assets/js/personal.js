@@ -63,8 +63,17 @@
         index = nearest;
         prev.disabled = index === 0;
         next.disabled = index === slides.length - 1;
-        dots.forEach(function (dot, i) { dot.setAttribute('aria-current', String(i === index)); });
+        var activeDot = 0;
+        dots.forEach(function (dot, i) { if (Number(dot.dataset.slideTo) <= index) activeDot = i; });
+        dots.forEach(function (dot, i) { dot.setAttribute('aria-current', String(i === activeDot)); });
+        var rail = panel.querySelector('.album-date-rail');
+        if (rail) rail.style.setProperty('--date-progress', (dots.length > 1 ? activeDot / (dots.length - 1) * 100 : 0) + '%');
+        var date = slides[index].dataset.date;
         var label = pad(index + 1) + ' / ' + pad(slides.length);
+        if (date) {
+          var monthSlides = slides.filter(function (slide) { return slide.dataset.date === date; });
+          label = date + (monthSlides.length > 1 ? ' · ' + (monthSlides.indexOf(slides[index]) + 1) + ' / ' + monthSlides.length : '');
+        }
         if (counter.textContent !== label) counter.textContent = label;
       }
 
@@ -75,7 +84,7 @@
 
       prev.addEventListener('click', function () { goTo((pendingIndex === null ? index : pendingIndex) - 1); });
       next.addEventListener('click', function () { goTo((pendingIndex === null ? index : pendingIndex) + 1); });
-      dots.forEach(function (dot, i) { dot.addEventListener('click', function () { goTo(i); }); });
+      dots.forEach(function (dot) { dot.addEventListener('click', function () { goTo(Number(dot.dataset.slideTo)); }); });
       track.addEventListener('keydown', function (event) {
         if (event.target !== track) return;
         var target = pendingIndex === null ? index : pendingIndex;

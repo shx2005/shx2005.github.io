@@ -1,0 +1,20 @@
+China provincial boundaries: Alibaba DataV.GeoAtlas
+https://geo.datav.aliyun.com/areas_v3/bound/100000_full.json
+Source properties and geometry simplified for a personal travel visualization.
+
+World countries and US/Japan first-level administrative boundaries: Natural Earth
+https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson
+https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_admin_1_states_provinces.geojson
+Public domain: https://www.naturalearthdata.com/about/terms-of-use/
+
+Processed with mapshaper 0.6.113, topology-preserving weighted simplification:
+China 12%, keep-shapes, coordinate precision 0.005 degrees.
+US/Japan 8%, keep-shapes, coordinate precision 0.005 degrees.
+World coordinate precision 0.01 degrees; Antarctica excluded from travel view.
+China and US/Japan outlines are rendered by the corresponding regional layer.
+Only IDs, names, group and decoration flags retained; no network map tiles used.
+
+Visited regions are maintained separately in _data/travel.yml.
+Library: Leaflet 1.9.4 (BSD-2-Clause); license in assets/vendor/leaflet/LICENSE.
+Japan city mapping: Tokyo -> JP-13, Osaka -> JP-27, Nagoya -> JP-23, Kyoto -> JP-26, Yokohama -> JP-14, Shizuoka/Fuji -> JP-22.
+https://www.japan.travel/en/destinations/tokai/aichi/

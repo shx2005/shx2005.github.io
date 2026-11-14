@@ -14,9 +14,9 @@
   {% for album in site.data.albums %}
   <div class="album-panel" id="panel-{{ album.id }}" role="tabpanel" aria-labelledby="tab-{{ album.id }}" data-album-panel="{{ album.id }}" {% unless forloop.first %}hidden{% endunless %}>
     {% if album.photos.size > 0 %}
-    <div class="album-track" id="track-{{ album.id }}" tabindex="0" role="group" aria-label="{{ album.title }}，可左右滑动，或用方向键切换" data-album-track>
+    <div class="album-track{% if album.photos.first.date %} album-track--dated{% endif %}" id="track-{{ album.id }}" tabindex="0" role="group" aria-label="{{ album.title }}，可左右滑动，或用方向键切换" data-album-track>
       {% for photo in album.photos %}
-      <figure class="album-slide" role="group" aria-roledescription="照片" aria-label="第 {{ forloop.index }} 张，共 {{ album.photos.size }} 张" data-slide>
+      <figure class="album-slide" role="group" aria-roledescription="照片" aria-label="第 {{ forloop.index }} 张，共 {{ album.photos.size }} 张" data-slide{% if photo.date %} data-date="{{ photo.date }}"{% endif %}>
         <a class="album-photo-link" href="{{ photo.image | relative_url }}" aria-label="放大查看：{{ photo.caption | escape }}">
           {% assign preview_base = photo.image | remove: '.jpg' %}
           <img class="album-lazy-image" src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='{{ photo.width }}' height='{{ photo.height }}'/%3E" data-src="{{ preview_base | append: '-960.webp' | relative_url }}" data-srcset="{{ preview_base | append: '-480.webp' | relative_url }} 480w, {{ preview_base | append: '-960.webp' | relative_url }} 960w" sizes="{% if photo.width < photo.height %}(max-width: 640px) 248px, (min-width: 1100px) 270px, 315px{% else %}(max-width: 640px) 75vw, (max-width: 925px) 64vw, (min-width: 1100px) 400px, 560px{% endif %}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" decoding="async" draggable="false">
@@ -26,10 +26,22 @@
       </figure>
       {% endfor %}
     </div>
-    <div class="album-controls" data-album-controls hidden>
+    <div class="album-controls{% if album.photos.first.date %} album-controls--dated{% endif %}" data-album-controls hidden>
+      {% if album.photos.first.date %}
+      <div class="album-dots album-date-rail" aria-label="按日期选择照片">
+        {% assign previous_date = '' %}
+        {% for photo in album.photos %}
+          {% if photo.date != previous_date %}
+          <button type="button" class="album-dot" aria-label="查看 {{ photo.date }} 的照片" aria-current="{% if forloop.first %}true{% else %}false{% endif %}" data-slide-to="{{ forloop.index0 }}"><span aria-hidden="true"></span><time datetime="{{ photo.datetime }}">{{ photo.date | slice: 5, 2 }}月</time></button>
+          {% assign previous_date = photo.date %}
+          {% endif %}
+        {% endfor %}
+      </div>
+      {% else %}
       <div class="album-dots" aria-label="选择照片">
         {% for photo in album.photos %}<button type="button" class="album-dot" aria-label="查看第 {{ forloop.index }} 张：{{ photo.caption | escape }}" aria-current="{% if forloop.first %}true{% else %}false{% endif %}" data-slide-to="{{ forloop.index0 }}"><span></span></button>{% endfor %}
       </div>
+      {% endif %}
       <span class="album-counter" aria-live="polite" aria-atomic="true" data-album-counter>01 / {% if album.photos.size < 10 %}0{% endif %}{{ album.photos.size }}</span>
       <div class="album-arrows">
         <button type="button" class="album-arrow" aria-label="上一张照片" aria-controls="track-{{ album.id }}" data-album-prev disabled><span aria-hidden="true">←</span></button>

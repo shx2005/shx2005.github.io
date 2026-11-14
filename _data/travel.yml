@@ -1,0 +1,38 @@
+china:
+  - {id: CN-230000, name: 黑龙江}
+  - {id: CN-210000, name: 辽宁}
+  - {id: CN-110000, name: 北京}
+  - {id: CN-120000, name: 天津}
+  - {id: CN-130000, name: 河北}
+  - {id: CN-140000, name: 山西}
+  - {id: CN-370000, name: 山东}
+  - {id: CN-610000, name: 陕西}
+  - {id: CN-440000, name: 广东}
+  - {id: CN-450000, name: 广西}
+  - {id: CN-810000, name: 香港}
+  - {id: CN-820000, name: 澳门}
+  - {id: CN-310000, name: 上海}
+  - {id: CN-320000, name: 江苏}
+  - {id: CN-330000, name: 浙江}
+  - {id: CN-350000, name: 福建}
+  - {id: CN-420000, name: 湖北}
+  - {id: CN-430000, name: 湖南}
+  - {id: CN-510000, name: 四川}
+  - {id: CN-500000, name: 重庆}
+  - {id: CN-530000, name: 云南}
+  - {id: CN-630000, name: 青海}
+  - {id: CN-620000, name: 甘肃}
+  - {id: CN-150000, name: 内蒙古}
+usa:
+  - {id: US-CA, name: 加利福尼亚州}
+  - {id: US-CO, name: 科罗拉多州}
+  - {id: US-AZ, name: 亚利桑那州}
+  - {id: US-WA, name: 华盛顿州}
+  - {id: US-NV, name: 内华达州}
+japan:
+  - {id: JP-13, name: 东京都, city: 东京}
+  - {id: JP-27, name: 大阪府, city: 大阪}
+  - {id: JP-23, name: 爱知县, city: 名古屋}
+  - {id: JP-26, name: 京都府, city: 京都}
+  - {id: JP-14, name: 神奈川县, city: 横滨}
+  - {id: JP-22, name: 静冈县, city: 静冈、富士}

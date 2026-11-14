@@ -63,3 +63,18 @@
 @media (prefers-reduced-motion: reduce) { .album-tabs button, .album-dot span, .album-arrow, .album-slide img { transition: none; } }
 
 @media (max-width: 360px) { .album-controls { flex-wrap: wrap; } .album-dots { margin-right: auto; } .album-counter { display: none; } }
+
+/* A month-based scrubber for dated travel photos; undated coffee keeps photo dots. */
+.album-track--dated { scrollbar-width: none; &::-webkit-scrollbar { display: none; } }
+.album-controls--dated { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .6rem; }
+.album-date-rail {
+  grid-column: 1 / -1; position: relative; display: flex; gap: 0;
+  &::before { content: ""; position: absolute; left: 10%; right: 10%; top: 12px; height: 2px; background: linear-gradient(to right, #66835c var(--date-progress, 0%), #d9e0d1 var(--date-progress, 0%)); }
+  .album-dot { position: relative; flex: 1; width: auto; height: 54px; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 8px; padding-top: 7px; }
+  .album-dot span { width: 12px; height: 12px; border: 3px solid #fbfaf7; box-shadow: 0 0 0 1px #c9d3bf; }
+  .album-dot[aria-current="true"] span { width: 12px; background: #52724b; box-shadow: 0 0 0 2px #7c9670; }
+  time { font-size: .8rem; color: #8c9684; font-variant-numeric: tabular-nums; }
+  .album-dot[aria-current="true"] time { color: #44643d; font-weight: 600; }
+}
+.album-controls--dated .album-counter { display: inline; font-size: .8rem; color: #63795b; }
+.album-controls--dated .album-arrows { grid-column: 2; }
