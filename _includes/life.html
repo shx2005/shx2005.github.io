@@ -5,8 +5,8 @@
     <p class="personal-intro__text">{{ site.data.life.intro }}</p>
     <nav class="personal-shortcuts" aria-label="探索主页">
       <a href="#life" target="_self">生活里的喜欢 <span aria-hidden="true">↓</span></a>
-      <a href="#travel" target="_self">看看旅行足迹 <span aria-hidden="true">↓</span></a>
       <a href="#albums" target="_self">翻翻生活影集 <span aria-hidden="true">↓</span></a>
+      <a href="#travel" target="_self">看看旅行足迹 <span aria-hidden="true">↓</span></a>
     </nav>
   </header>
 
@@ -47,6 +47,19 @@
     </section>
   </section>
 
-  {% include travel-map.html %}
+  <div class="personal-notes">
+    <section class="personal-note" aria-labelledby="thoughts-title">
+      <h2 id="thoughts-title">最近思考的一些问题</h2>
+      {% for thought in site.data.life.thoughts %}<p>{{ thought | escape }}</p>{% endfor %}
+    </section>
+    <section class="personal-note" aria-labelledby="learning-title">
+      <h2 id="learning-title">最近学的一些杂七杂八的知识</h2>
+      <ol>
+        {% for item in site.data.life.learning %}<li>{{ item | escape }}</li>{% endfor %}
+      </ol>
+    </section>
+  </div>
+
   {% include albums.html %}
+  {% include travel-map.html %}
 </div>

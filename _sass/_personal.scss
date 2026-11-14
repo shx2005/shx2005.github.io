@@ -160,3 +160,20 @@
   .masthead__menu-item--lg { padding-right: 0.3em; }
   .masthead .greedy-nav .visible-links a { margin-left: 0.5rem; margin-right: 0.5rem; font-size: 0.75rem; }
 }
+
+.page__content .personal-notes {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1rem;
+  margin-top: 2.5rem;
+  .personal-note { padding: 1.5rem; border: 1px solid #e1e6d8; border-radius: 14px; background: #fffefa; min-width: 0; }
+  h2 { scroll-margin-top: 6rem; margin: 0 0 1rem; padding: 0; border: 0; color: #496049; font-size: 1.0625rem; font-weight: 600; line-height: 1.6; }
+  p, ol { margin: 0; color: #67735f; font-size: 1rem; line-height: 1.85; overflow-wrap: anywhere; }
+  ol { padding-left: 1.4rem; }
+  li { padding-left: .2rem; margin-bottom: .45rem; }
+  li:last-child { margin-bottom: 0; }
+  li::marker { color: #8b9a7f; font-variant-numeric: tabular-nums; }
+  @media (max-width: 640px) {
+    .personal-note { padding: 1.25rem; }
+  }
+}
