@@ -9,6 +9,32 @@
     var panels = Array.from(root.querySelectorAll('[data-album-panel]'));
     var refreshers = new Map();
 
+    // Native lazy loading may fetch distant slides. Observe the clipped viewport
+    // instead, so hidden albums and off-screen slides do not compete with the page.
+    function loadPreview(img) {
+      if (!img.dataset.src) return;
+      img.srcset = img.dataset.srcset;
+      img.src = img.dataset.src;
+      delete img.dataset.src;
+      delete img.dataset.srcset;
+    }
+    if ('IntersectionObserver' in window) {
+      var imageObserver = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (!entry.isIntersecting) return;
+          loadPreview(entry.target);
+          imageObserver.unobserve(entry.target);
+        });
+      }, {rootMargin: '240px 0px', threshold: 0.01});
+      root.querySelectorAll('img[data-src]').forEach(function (img) { imageObserver.observe(img); });
+    } else {
+      root.querySelectorAll('img[data-src]').forEach(function (img) {
+        img.loading = 'lazy';
+        loadPreview(img);
+      });
+    }
+
+
     panels.forEach(function (panel) {
       var track = panel.querySelector('[data-album-track]');
       if (!track) return;
@@ -76,7 +102,7 @@
       // Keep the gallery's enlarged photos separate from social QR-code images.
       if (window.jQuery && window.jQuery.fn.magnificPopup) {
         window.jQuery(panel).find('.album-photo-link').magnificPopup({
-          type: 'image', gallery: {enabled: true}, image: {titleSrc: 'aria-label'},
+          type: 'image', gallery: {enabled: true, preload: [0, 0]}, image: {titleSrc: 'aria-label'},
           closeOnContentClick: false, mainClass: 'mfp-fade'
         });
       }

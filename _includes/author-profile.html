@@ -5,7 +5,10 @@
 <div itemscope itemtype="http://schema.org/Person" class="profile_box">
 
   <div class="author__avatar">
-    <img src="{{ author.avatar | relative_url }}" class="author__avatar" alt="{{ author.name }}">
+    <picture>
+      {% if author.avatar_webp %}<source type="image/webp" srcset="{{ author.avatar_webp | relative_url }}">{% endif %}
+      <img src="{{ author.avatar | relative_url }}" class="author__avatar" alt="{{ author.name }}" width="512" height="512" fetchpriority="high" decoding="async">
+    </picture>
   </div>
 
   <div class="author__content">

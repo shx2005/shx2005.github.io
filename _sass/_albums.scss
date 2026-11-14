@@ -21,11 +21,11 @@
   &::-webkit-scrollbar-thumb { background: #bdc8bb; border-radius: 4px; }
 }
 .page__content .album-slide {
-  flex: 0 0 var(--slide-width); min-width: 0; margin: 0; scroll-snap-align: start;
+  display: block; flex: 0 0 var(--slide-width); min-width: 0; margin: 0; scroll-snap-align: start;
   border: 1px solid #e6e4da; border-radius: 16px; overflow: hidden;
   background: #fffefa; box-shadow: 0 3px 12px rgba(62,49,30,.035);
   .album-photo-link { display: block; padding: 1rem; background: #f0eae0; text-decoration: none; }
-  img { display: block; width: 100%; height: clamp(300px,40vw,420px); object-fit: contain; border-radius: 7px; transition: opacity 180ms ease; }
+  img { display: block; margin: 0; width: 100%; height: clamp(300px,40vw,420px); object-fit: contain; border-radius: 7px; transition: opacity 180ms ease; }
   a:hover img { box-shadow: none; opacity: .94; }
   figcaption { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin: 0; padding: 1rem 1.1rem; color: #4c594f; font-size: .82rem; line-height: 1.6; }
 }

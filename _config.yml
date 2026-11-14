@@ -30,6 +30,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Haoxiang Sun"
   avatar           : "images/android-chrome-512x512.png"
+  avatar_webp      : "/images/profile-256.webp"
   bio              : ""
   location         : "Beijing / Chengdu / Shenzhen"
   employer         :
@@ -74,6 +75,7 @@ include:
   - _pages
   - files
 exclude:
+  - scripts
   - docs
   - google_scholar_crawler
   - "*.sublime-project"
