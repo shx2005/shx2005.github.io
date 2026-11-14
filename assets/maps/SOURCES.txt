@@ -15,6 +15,6 @@ China and US/Japan outlines are rendered by the corresponding regional layer.
 Only IDs, names, group and decoration flags retained; no network map tiles used.
 
 Visited regions are maintained separately in _data/travel.yml.
-Library: Leaflet 1.9.4 (BSD-2-Clause); license in assets/vendor/leaflet/LICENSE.
+Library: Leaflet 1.9.4 (BSD-2-Clause); license in assets/lib/leaflet/LICENSE.
 Japan city mapping: Tokyo -> JP-13, Osaka -> JP-27, Nagoya -> JP-23, Kyoto -> JP-26, Yokohama -> JP-14, Shizuoka/Fuji -> JP-22.
 https://www.japan.travel/en/destinations/tokai/aichi/
