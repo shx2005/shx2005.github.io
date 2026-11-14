@@ -1,5 +1,5 @@
 greeting: "你好，我是浩翔。"
-intro: "这里有研究，也有奶咖、音乐，和生活里的小小梦想。"
+intro: "喜欢奶咖，也喜欢听歌。梦想是开一家自己的花店，或者咖啡店。"
 cities:
   - 北京
   - 成都
@@ -12,5 +12,8 @@ artists:
 dream: "梦想是开一家自己的花店，或者咖啡店。"
 # Add only the owner's real photographs, with a local image path and caption.
 # Example fields: image: /images/life/filename.jpg, alt: ..., caption: ...
-# The gallery is omitted entirely until photographs are provided.
+# These labeled spaces are shown until real photographs are provided.
+photo_slots:
+  - 生活随拍
+  - 咖啡日常
 photos: []

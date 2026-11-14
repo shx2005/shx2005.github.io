@@ -56,7 +56,6 @@
     </section>
   </section>
 
-  {% if site.data.life.photos.size > 0 %}
   <section class="personal-gallery" aria-labelledby="moments-title">
     <div class="personal-section-title">
       <p class="personal-eyebrow">LITTLE MOMENTS</p>
@@ -70,8 +69,17 @@
         </a>
         <figcaption>{{ photo.caption | escape }}</figcaption>
       </figure>
+      {% else %}
+      {% for label in site.data.life.photo_slots %}
+      <figure class="personal-photo-slot">
+        <div class="personal-photo-slot__frame" role="img" aria-label="{{ label | escape }}，照片待补充">
+          <span aria-hidden="true">＋</span>
+          <p>照片待补充</p>
+        </div>
+        <figcaption>{{ label | escape }}</figcaption>
+      </figure>
+      {% endfor %}
       {% endfor %}
     </div>
   </section>
-  {% endif %}
 </div>
