@@ -58,14 +58,14 @@
 
   <section class="personal-gallery" aria-labelledby="moments-title">
     <div class="personal-section-title">
-      <p class="personal-eyebrow">LITTLE MOMENTS</p>
-      <h2 id="moments-title">生活碎片</h2>
+      <p class="personal-eyebrow">COFFEE / 咖啡</p>
+      <h2 id="moments-title">{{ site.data.life.gallery_title | escape }}</h2>
     </div>
     <div class="personal-photos">
       {% for photo in site.data.life.photos %}
       <figure>
         <a href="{{ photo.image | relative_url }}" aria-label="查看照片：{{ photo.alt | escape }}">
-          <img src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async">
+          <img src="{{ photo.image | relative_url }}" alt="{{ photo.alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="lazy" decoding="async">
         </a>
         <figcaption>{{ photo.caption | escape }}</figcaption>
       </figure>
