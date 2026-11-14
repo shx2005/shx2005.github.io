@@ -14,7 +14,7 @@
     - {label: Model, url: "https://huggingface.co/hao05/Dr_Seg"}
 
 - id: v-zero
-  title: "V-Zero: Answer-Label-Free On-Policy Distillation with Contrastive Evidence Gating for Fine-Grained Visual Reasoning"
+  title: "V-Zero: Gating On-Policy Distillation with Contrastive Visual Evidence for Fine-Grained Visual Reasoning"
   authors: "<strong>Haoxiang Sun</strong>*, Zhihang Yi*, Langxuan Deng, Yuhao Zhou, Peiqi Jia, Jian Zhao, Li Yuan, Jiancheng Lv, Tao Wang"
   venue: "arXiv preprint · 2026"
   image: /images/publications/v-zero.jpg

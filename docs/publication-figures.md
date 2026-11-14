@@ -6,6 +6,8 @@ and the papers and author-maintained repositories on 2026-11-14.
 CVPR 2026 and Information Fusion are distinguished from the V-Zero arXiv preprint
 and the UniWorld-Design technical report (as clarified by the author).
 The V-Zero release item uses its arXiv submission month, June 2026.
+The displayed V-Zero title uses the second-version title supplied by the author
+on 2026-11-14. Its figure source below records the version used for the thumbnail.
 
 Figures are taken from the author's papers, resized proportionally to 1200 pixels
 wide and JPEG-compressed for the homepage. No scientific content was redrawn,
