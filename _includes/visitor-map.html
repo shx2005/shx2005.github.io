@@ -1,0 +1,9 @@
+{% if site.visitor_map.script_url and site.visitor_map.script_url != "" %}
+<section class="visitor-map" aria-labelledby="visitor-map-title">
+  <h2 id="visitor-map-title">🌍 Visitors</h2>
+  <div class="visitor-map__widget">
+    <script type="text/javascript" id="{{ site.visitor_map.script_id | escape }}" src="{{ site.visitor_map.script_url | escape }}" async></script>
+    <noscript>Enable JavaScript to view the visitor map.</noscript>
+  </div>
+</section>
+{% endif %}

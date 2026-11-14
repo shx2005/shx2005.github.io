@@ -111,3 +111,5 @@ From Structure to Synergy: A Survey of Vision-Language Perception Paradigm Evolu
 - **Languages**: Mandarin (native), English (fluent)
 - **Programming Languages**: C/C++, Python
 - **Frameworks**: PyTorch, vLLM, VeRL
+
+{% include visitor-map.html %}

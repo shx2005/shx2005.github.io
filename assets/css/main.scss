@@ -126,6 +126,25 @@ h1:before, .anchor:before {
     color: #d35400;
 }
 
+.visitor-map {
+    clear: both;
+    margin-top: 2rem;
+    padding-top: 1rem;
+    border-top: 1px solid $border-color;
+}
+
+.visitor-map__widget {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+
+    iframe,
+    img,
+    canvas {
+        max-width: 100%;
+    }
+}
+
 .university-logos {
     display: flex;
     flex-wrap: wrap;

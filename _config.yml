@@ -11,6 +11,13 @@ description              : "An undergraduate student on a journey to taste great
 repository               : "shx2005/shx2005.github.io"
 google_scholar_stats_use_cdn : true
 
+# Visitor map: paste the src URL from the map provider's embed script here.
+# Use the code generated specifically for https://shx2005.github.io/.
+# Leave empty to hide the entire section until the widget is configured.
+visitor_map:
+  script_url: "https://mapmyvisitors.com/map.js?d=pzWeCK_gdLhtjGN-ZQJXvs57Y5e70Py26WU6xGa0FkY&cl=ffffff&w=a"
+  script_id: "mapmyvisitors"
+
 # google analytics
 google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
 
