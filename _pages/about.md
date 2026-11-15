@@ -56,7 +56,7 @@ I am a pre-training intern at StepFun and a research intern with [YuanGroup at P
 
 # Academic Service
 
-- Reviewer: **AAAI 2027**, **ICLR 2027**.
+- Reviewer: **AAAI 2027**, **ICLR 2027**, **CVPR 2027**.
 
 # Open Source Contributions
 
